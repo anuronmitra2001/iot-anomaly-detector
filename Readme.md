@@ -79,11 +79,11 @@ The notebook will collect the data from the station and train the models. The fi
 
 The `TRAIN_MODELS` will be used each time in imputers, scaling, model training and warning limit setting as an IF condition to see if the switch is on or off.
 
-Even though the saved trained models and warning limits can reproduce results, as new station data becomes available, changes in the readings may reduce their suitability over time, and this would cause the model performance to become worse and the warning limits may not be the same each time. So retraining and recalibration will be needed periodically.
+Even though the saved trained models and warning limits can reproduce results, as new station data becomes available, changes in the readings may reduce their suitability over time, and this would cause the model performance to become worse and the warning limits may not be the same each time unless it is using saved files. So retraining and recalibration will be needed periodically.
 
 ## Everything needed for rerunning and updating the dashboard
 
-- Docker desktop and also Python 3.13 with Jupyter notebook.
+- Docker desktop or also Python 3.13 with Jupyter notebook.
 - To upload new results, access is needed to the existing Supabase project and its current secret key.
 - To change the published dashboard, access is needed to the existing GitHub dashboard repository and the connected Vercel project.
 
@@ -157,7 +157,7 @@ Open the notebook and run the cells from top to bottom. Enter the existing proje
 
 ## Update the existing dashboard
 
-The dashboard link is https://iot-anomaly-detectiondashboard.vercel.app/ and the source for it is in the downloaded folder from Git `Dashboard/index.html`, and it is also available in the connected Github repository https://github.com/anuronmitra2001/IOT-Dashboard, where it can be edited. It has been deployed through the existing Vercel project. Changes can also made to the dashboard after locally editing the index.html file locally, but then the edited file must be committed to the connected dashboard GitHub repository for Vercel to deploy it.
+The dashboard link is https://iot-anomaly-detectiondashboard.vercel.app/ and the source for it is in the downloaded folder from Git `index.html`, and it is also available in the connected Github repository https://github.com/anuronmitra2001/IOT-Dashboard, where it can be edited. It has been deployed through the existing Vercel project. Changes can also made to the dashboard after locally editing the index.html file locally, but then the edited file must be committed to the connected dashboard GitHub repository for Vercel to deploy it.
 
 After editing, commit the change to its production branch and then Vercel will build a new deployment. Check for Deployments in the existing Vercel project and wait for the new deployment to show Ready and then refresh the dashboard in the browser.
 
