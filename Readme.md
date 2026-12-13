@@ -59,9 +59,7 @@ iot-anomaly-detector/
 ├── Dockerfile                  # Instructions for building the Docker image
 ├── requirements.txt            # Python packages used by the notebook
 ├── Readme.md                   # Project explanation and instructions
-├── Dashboard/                  # Dashboard files
-│   └── index.html              # Dashboard webpage
-├── iot_data/                   # Downloaded station logs and prepared data
+├── index.html                  # Dashboard webpage
 └── saved_models/               # Saved models, preprocessing tools and limits
     ├── autoencoder.keras       # Trained autoencoder
     ├── lstm.keras              # Trained LSTM
